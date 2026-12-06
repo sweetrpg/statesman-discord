@@ -87,7 +87,7 @@ frozenlist==1.8.0
     #   aiosignal
 future==1.0.0
     # via flask-inputs
-idna==3.20
+idna==3.21
     # via
     #   requests
     #   yarl
@@ -137,7 +137,7 @@ packaging==26.4
     #   sphinx
 pallets-sphinx-themes==2.5.0
     # via -r requirements/docs.in
-pika==1.5.0
+pika==1.5.1
     # via -r requirements/app.in
 propcache==0.5.4
     # via
@@ -196,11 +196,11 @@ rstcheck==6.3.1
     # via -r requirements/docs.in
 rstcheck-core==1.3.2
     # via rstcheck
-sentry-sdk[flask]==3.0.1
+sentry-sdk[flask]==3.0.2
     # via -r requirements/app.in
 shellingham==1.5.4
     # via typer
-snowballstemmer==3.1.1
+snowballstemmer==3.2.1
     # via sphinx
 sphinx==9.0.4
     # via
