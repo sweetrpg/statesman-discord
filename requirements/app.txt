@@ -76,7 +76,7 @@ frozenlist==1.8.0
     #   aiosignal
 future==1.0.0
     # via flask-inputs
-idna==3.21
+idna==3.22
     # via
     #   requests
     #   yarl
@@ -155,7 +155,7 @@ rpds-py==2026.9.1
     # via
     #   jsonschema
     #   referencing
-sentry-sdk[flask]==3.0.2
+sentry-sdk[flask]==3.1.0
     # via -r requirements/app.in
 typing-extensions==4.16.0
     # via
