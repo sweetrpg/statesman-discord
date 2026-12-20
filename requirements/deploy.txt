@@ -101,7 +101,7 @@ markupsafe==3.0.4
     #   wtforms
 msgspec==0.23.0
     # via flask-session
-multidict==7.2.1
+multidict==7.3.0
     # via
     #   aiohttp
     #   yarl
@@ -113,7 +113,7 @@ ordered-set==4.1.0
     # via flask-limiter
 packaging==26.4
     # via limits
-pika==1.5.1
+pika==1.5.2
     # via -r requirements/app.in
 propcache==0.5.4
     # via
@@ -131,7 +131,7 @@ python-dateutil==4.0.0
     # via kubernetes
 python-dotenv==1.2.4
     # via -r requirements/app.in
-pyyaml==6.0.4
+pyyaml==6.0.5
     # via
     #   -r requirements/app.in
     #   kubernetes
@@ -172,7 +172,7 @@ typing-inspection==0.4.5
     # via pydantic
 tzdata==2026.6
     # via python-dateutil
-urllib3==2.8.0
+urllib3==2.8.1
     # via
     #   kubernetes
     #   requests

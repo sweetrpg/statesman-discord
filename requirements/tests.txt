@@ -17,7 +17,7 @@ aiosignal==1.4.0
     # via aiohttp
 annotated-types==0.8.0
     # via pydantic
-asgiref==3.13.0
+asgiref==3.14.0
     # via -r requirements/tests.in
 attrs==26.1.0
     # via
@@ -60,7 +60,7 @@ distlib==0.4.5
     # via virtualenv
 durationpy==0.12
     # via kubernetes
-filelock==4.5.3
+filelock==4.7.0
     # via
     #   python-discovery
     #   tox
@@ -123,7 +123,7 @@ markupsafe==3.0.4
     #   wtforms
 msgspec==0.23.0
     # via flask-session
-multidict==7.2.1
+multidict==7.3.0
     # via
     #   aiohttp
     #   yarl
@@ -140,9 +140,9 @@ packaging==26.4
     #   pytest
     #   tox
     #   virtualenv
-pika==1.5.1
+pika==1.5.2
     # via -r requirements/app.in
-platformdirs==4.14.10
+platformdirs==4.16.0
     # via
     #   tox
     #   virtualenv
@@ -165,7 +165,7 @@ pygments==2.21.0
     # via pytest
 pynacl==1.6.2
     # via -r requirements/app.in
-pyproject-api==1.14.0
+pyproject-api==1.14.2
     # via tox
 pytest==9.2.0
     # via
@@ -175,13 +175,13 @@ pytest-cov==7.1.0
     # via -r requirements/tests.in
 python-dateutil==4.0.0
     # via kubernetes
-python-discovery==1.9.12
+python-discovery==1.9.15
     # via
     #   tox
     #   virtualenv
 python-dotenv==1.2.4
     # via -r requirements/app.in
-pyyaml==6.0.4
+pyyaml==6.0.5
     # via
     #   -r requirements/app.in
     #   kubernetes
@@ -209,7 +209,7 @@ sentry-sdk[flask]==3.1.0
     # via -r requirements/app.in
 tomli-w==1.2.0
     # via tox
-tox==4.68.4
+tox==4.71.1
     # via -r requirements/tests.in
 typing-extensions==4.16.0
     # via
@@ -227,14 +227,14 @@ typing-inspection==0.4.5
     # via pydantic
 tzdata==2026.6
     # via python-dateutil
-urllib3==2.8.0
+urllib3==2.8.1
     # via
     #   kubernetes
     #   requests
     #   sentry-sdk
 uwsgi==2.0.31
     # via -r requirements/app.in
-virtualenv==21.17.5
+virtualenv==21.19.0
     # via tox
 websocket-client==1.9.2
     # via kubernetes

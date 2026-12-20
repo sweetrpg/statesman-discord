@@ -107,7 +107,7 @@ kubernetes==37.0.3
     # via -r requirements/app.in
 limits[redis]==5.8.0
     # via flask-limiter
-markdown-it-py==4.3.0
+markdown-it-py==4.4.0
     # via rich
 markupsafe==3.0.4
     # via
@@ -120,7 +120,7 @@ mdurl==0.1.2
     # via markdown-it-py
 msgspec==0.23.0
     # via flask-session
-multidict==7.2.1
+multidict==7.3.0
     # via
     #   aiohttp
     #   yarl
@@ -137,7 +137,7 @@ packaging==26.4
     #   sphinx
 pallets-sphinx-themes==2.5.0
     # via -r requirements/docs.in
-pika==1.5.1
+pika==1.5.2
     # via -r requirements/app.in
 propcache==0.5.4
     # via
@@ -163,7 +163,7 @@ python-dateutil==4.0.0
     # via kubernetes
 python-dotenv==1.2.4
     # via -r requirements/app.in
-pyyaml==6.0.4
+pyyaml==6.0.5
     # via
     #   -r requirements/app.in
     #   kubernetes
@@ -230,7 +230,7 @@ sphinxcontrib-qthelp==2.0.0
     # via sphinx
 sphinxcontrib-serializinghtml==2.0.0
     # via sphinx
-typer==0.29.3
+typer==0.29.5
     # via rstcheck
 typing-extensions==4.16.0
     # via
@@ -247,7 +247,7 @@ typing-inspection==0.4.5
     # via pydantic
 tzdata==2026.6
     # via python-dateutil
-urllib3==2.8.0
+urllib3==2.8.1
     # via
     #   kubernetes
     #   requests
